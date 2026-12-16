@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dkt6txssmofm5"]
+
+[ext_resource type="PackedScene" uid="uid://q6teu3scf6oh" path="res://Scenes/player.tscn" id="1_qy1gt"]
+
+[node name="Beach" type="Node2D" unique_id=16955426]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=329407013]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.79762787, 0.69897455, 0.40519702, 1)
+
+[node name="Player" parent="." unique_id=1376632300 instance=ExtResource("1_qy1gt")]
